@@ -9,7 +9,6 @@
              d:DataContext="{d:DesignInstance {x:Type viewModels:LoginViewModel}, IsDesignTimeCreatable=True}"
              d:DesignHeight="250" d:DesignWidth="400"
              MinWidth="400"
-             SnapsToDevicePixels="True"
              UseLayoutRounding="True"
              DataContextChanged="UserControl_DataContextChanged">
 
